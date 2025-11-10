@@ -1,0 +1,9 @@
+@import url("./ui-item/item.css");
+
+.nav-ui-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--base-gap);
+    align-items: center;
+    justify-content: center;
+}

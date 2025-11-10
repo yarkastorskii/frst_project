@@ -1,0 +1,29 @@
+@import url("./ui-btn/close-btn.css");
+@import url("./ui-list/list.css");
+
+.nav-ui-block {
+    display: flex;
+    position: fixed;
+    flex-direction: column;
+    padding: var(--all-page-paddings);
+    gap: var(--base-gap);
+    width: 100%;
+    background-color: var(--header-bg-color);
+    backdrop-filter: blur(12px);
+    align-self: center;
+    justify-self: center;
+    z-index: 1100;
+    top: 0;
+
+    transition: transform 0.3s ease-in-out;
+}
+
+.nav-ui-block.hidden {
+    transform: translateY(-1000px);
+}
+
+.nav-ui-block span {
+    align-self: center;
+    justify-self: flex-end;
+    color: var(--section-about-text-color);
+}

@@ -2,4 +2,14 @@
     display: flex;
     position: absolute;
     z-index: -1;
+    animation: dinamic_rotate_vector 5s ease-in-out infinite;
+}
+
+@keyframes dinamic_rotate_vector {
+    0%,100% {
+        transform: rotateZ(-7deg);
+    }
+    50% {
+        transform: rotateZ(17.5deg);
+    }
 }

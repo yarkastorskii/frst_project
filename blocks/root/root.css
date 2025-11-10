@@ -1,4 +1,6 @@
 :root {
+    --nav-ui-btn-img: url("./btn-img/Group-light.svg");
+    --media-header-button: url("./media--btn-img/vector-light.svg");
     --base-wdh-box: 50%;
     --font-family:  Arial, Helvetica, sans-serif;
     --header-bg-color: #ffffff7c;
@@ -38,6 +40,8 @@
 }
 
 [data-theme="dark"] {
+    --nav-ui-btn-img: url("./btn-img/Group-dark.svg");
+    --media-header-button: url("./media--btn-img/vector-dark.svg");
     --header-bg-color: #3030307c;
     --bg-color: #303030;
     --bg-sec-color: #252525;

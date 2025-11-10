@@ -1,0 +1,17 @@
+.close-ui-btn {
+    position: relative;
+    right: 5vw;
+    background-image: var(--nav-ui-btn-img);
+    height: 30px;
+    width: 30px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-color: #ffffff00;
+    align-self: flex-end;
+    justify-content: flex-start;
+}
+
+.close-ui-btn:hover {
+    cursor: pointer;
+}
