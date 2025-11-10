@@ -1,0 +1,20 @@
+.skill-bar-progress {
+    width:0%;
+    height: 5px;
+    border-radius: 5px;
+    overflow: hidden;
+    position: relative;
+    background-color: var(--skills-bar-progress);
+}
+
+.skill-bar-progress.html5 {
+    width: 75%;
+}
+
+.skill-bar-progress.css3 {
+    width: 64.75%;
+}
+
+.skill-bar-progress.javascript {
+    width: 50%;
+}

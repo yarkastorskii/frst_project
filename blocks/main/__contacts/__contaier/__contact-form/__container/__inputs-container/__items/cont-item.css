@@ -1,0 +1,19 @@
+.cont-container-item {
+    display: flex;
+    box-sizing: border-box;
+    flex-direction: column;
+}
+
+.cont-container-item input {
+    border-bottom: var(--con-input-border);
+    padding: var(--inputs-paddings);
+    box-sizing: border-box;
+    background-color: var(--bg-color);
+}
+
+.cont-container-item p {
+    font-weight: 400;
+    font-size: 12px;
+    margin-top: 0.4vw;
+    margin-bottom: 3vw;
+}

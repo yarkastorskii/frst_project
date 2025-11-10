@@ -1,0 +1,50 @@
+@import url("./__card-box/card-box.css");
+@import url("./__card-box/card-block.css");
+
+.project-card {
+    border: var(--grid-box-border);
+    border-radius: 10px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: var(--grid-card-padding);
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+
+.project-card.A {
+    background-image: 
+        linear-gradient(var(--project-card-filter-brightness)),
+        url("../card-img/image-45.svg");
+}
+
+.project-card.B {
+    background-image: 
+        linear-gradient(var(--project-card-filter-brightness)),
+        url("../card-img/image-46.svg");
+}
+
+.project-card.C {
+    background-image: 
+        linear-gradient(var(--project-card-filter-brightness)),
+        url("../card-img/image-43.svg");
+}
+
+.project-card.E {
+    background-image: 
+        linear-gradient(var(--project-card-filter-brightness)),
+        url("../card-img/image-41.svg");
+}
+
+.project-card.F {
+    background-image: 
+        linear-gradient(var(--project-card-filter-brightness)),
+        url("../card-img/image-44.svg");
+}
+.project-card.G {
+    background-image: 
+        linear-gradient(var(--project-card-filter-brightness)),
+        url("../card-img/image-47.svg");
+}
+

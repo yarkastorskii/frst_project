@@ -1,0 +1,5 @@
+.hero__img {
+    display: flex;
+    position: relative;
+    z-index: 0;
+}

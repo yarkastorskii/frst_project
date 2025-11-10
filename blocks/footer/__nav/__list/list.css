@@ -1,0 +1,7 @@
+@import url("./item/item.css");
+
+.footer__list {
+    display: flex;
+    width: 100%;
+    flex-wrap: nowrap;
+}

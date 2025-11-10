@@ -1,0 +1,9 @@
+@import url("./__skills_list/skills-list.css");
+@import url("./__developer-skill/dev-skills.css");
+
+.skils__container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 3vh;
+}

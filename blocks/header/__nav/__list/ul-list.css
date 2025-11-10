@@ -1,0 +1,9 @@
+.nav__list {
+    list-style: none;
+    gap: var(--base-gap);
+}
+
+.nav__list * {
+    color: var(--text-color);
+    text-decoration: none;
+}

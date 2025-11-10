@@ -1,0 +1,11 @@
+@import url("./__vector/vector.css");
+@import url("./__img/img.css");
+
+.hero__img-box {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    transform: scale(75%);
+    position: relative;
+}

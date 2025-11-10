@@ -1,0 +1,23 @@
+@import url("./__inputs-container/inputs.css");
+@import url("./__text-area-block/message-area.css");
+@import url("./__btn-area/area.css");
+
+.contact-form__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--base-gap);
+    box-sizing: border-box;
+}
+
+.contact-form__container label {
+    font-weight: 700;
+    font-style: bold;
+    font-size: 20px;
+}
+
+.need-form::after {
+    content: " *";
+    color: #FF0000;
+}

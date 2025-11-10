@@ -1,0 +1,16 @@
+@import url("./__list/list.css");
+
+.footer__first-nav-links {
+    display: block;
+}
+
+.footer__sec-nav_to-top a {
+    color: var(--ftr-to-top-color);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer__sec-nav_to-top a:active {
+    color: var(--ftr-to-top-color-active);
+    text-decoration: underline;
+}

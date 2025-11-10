@@ -1,0 +1,23 @@
+.hero__about {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    width: 100%;
+    justify-content: start;
+    align-items: stretch;
+}
+
+.hero__about b {
+    color: var(--own-text-color);
+}
+
+.hero__about h1 {
+    font-size: 40px;
+    font-style: bold;
+    font-weight: 700;
+}
+
+.hero__about p {
+    font-size: 16px;
+    font-weight: 400;
+}

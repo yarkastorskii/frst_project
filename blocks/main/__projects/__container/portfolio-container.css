@@ -1,0 +1,7 @@
+@import url("./cards/card.css");
+
+
+.portfolio-container {
+    display: grid;
+    grid-auto-rows: minmax(100px, auto);
+}

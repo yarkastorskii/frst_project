@@ -1,0 +1,11 @@
+@import url("./__about-info/about-inf.css");
+@import url("./__article-box/article-box.css");
+@import url("./__contact-form/form.css");
+
+.contacts__container {
+    height: auto;
+    width: 100%;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+}

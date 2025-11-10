@@ -1,0 +1,6 @@
+.skills__list_item {
+    background-color: var(--item-bg-color);
+    color: white;
+    border-radius: 2px;
+    padding: var(--base-padding);
+}

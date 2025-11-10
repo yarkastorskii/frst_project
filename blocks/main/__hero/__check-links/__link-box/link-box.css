@@ -1,0 +1,25 @@
+.link_box {
+    height: 40px;
+    width: 40px;
+    border: var(--box-links-border);
+    border-radius: 2px;
+    background-color: var(--box-links-bg);
+}
+
+.link_box.nth1 {
+    background-image: url("../../images/git-vector.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.link_box.nth2 {
+    background-image: url("../../images/telegram-vector.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.link_box.nth3 {
+    background-image: url("../../images/in-vector.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+}

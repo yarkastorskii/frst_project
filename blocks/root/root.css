@@ -1,0 +1,70 @@
+:root {
+    --base-wdh-box: 50%;
+    --font-family:  Arial, Helvetica, sans-serif;
+    --header-bg-color: #ffffff7c;
+    --all-page-paddings: 3vw;
+    --bg-color: #FFFFFF;
+    --bg-sec-color: #FFDA74;
+    --text-color: #1B1B1B;
+    --card-text-color: #FFFFFF;
+    --item-bg-color: #1B1B1B;
+    --own-text-color: #1664EA;
+    --section-about-text-color: #1B1B1B40;
+    --card-bg: #f5f5f5;
+    --nav_bd_color: darkgrey;
+    --check-gap: 1.5rem;
+    --base-gap: 0.8rem;
+    --skill-box-gap: 2.0rem;
+    --base-padding: 1.0rem;
+    --out-section-margin: 3rem;
+    --base-margin: 1.0rem;
+    --skill-bar-gap: 0.33rem;
+    --grid-card-padding: 2rem;
+    --grid-cards-gaps: 1% 1%;
+
+    --box-links-border: #E8E8E8 solid 1px;
+    --box-links-bg: #FFFFFF;
+    --skills-bar-progress: #1B1B1B;
+    --grid-box-border: none;
+    --exp-item-box-border: 1px solid #1B1B1B40;
+    --con-input-border: 2px solid #1B1B1B40;
+    --inputs-paddings: 0.5rem;
+    --areatext-padding: 1.2rem;
+
+    --project-card-filter-brightness: rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4);
+    --right-border-ftr: #404040 solid 1px;
+    --ftr-to-top-color: #FFDA74;
+    --ftr-to-top-color-active: #FFDA74d2;
+}
+
+[data-theme="dark"] {
+    --header-bg-color: #3030307c;
+    --bg-color: #303030;
+    --bg-sec-color: #252525;
+    --text-color: #E1E1E1;
+    --card-text-color: #E1E1E1;
+    --item-bg-color: #303030;
+    --own-text-color: #1664EA;
+    --section-about-text-color: #FFFFFF40;
+    --nav_bd_color: black;
+    --card-bg: #333232;
+
+    --box-links-border: none;
+    --box-links-bg: #1664EA;
+    --skills-bar-progress: #1664EA;
+    --grid-box-border: #E1E1E1 solid 1px;
+    --exp-item-box-border: 1px solid #FFFFFF40;
+    --con-input-border: 2px solid #FFFFFF40;
+
+    --ftr-to-top-color: #1664EA;
+    --ftr-to-top-color-active: #1664EAd2; 
+}
+
+
+.section-about {
+    letter-spacing: 30%;
+    color: var(--section-about-text-color);
+    margin-bottom: 1vh;
+}
+
+/* @import url("./root_media.css"); */

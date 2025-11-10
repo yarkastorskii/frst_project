@@ -1,0 +1,12 @@
+.body {
+    background-color: var(--bg-color);
+    font-family: var(--font-family);
+    color: var(--text-color);
+    transition: color .1s ease-in-out;
+    transition: background-color .1s ease-in-out;
+}
+
+section {
+    margin-bottom: var(--out-section-margin);
+}
+

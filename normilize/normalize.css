@@ -1,0 +1,16 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    gap: 0px;
+    border: none;
+    border-radius: 0px;
+}
+
+body {
+    background-color: whitesmoke;
+    color: rgb(20, 20, 20);
+}
+
+ul {
+    list-style: none;
+}

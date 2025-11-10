@@ -1,0 +1,7 @@
+.skills__scale-box {
+    display: flex;
+    flex-direction: column;
+    row-gap: var(--skill-bar-gap);
+    justify-content: space-around;
+    width: 100%;
+}

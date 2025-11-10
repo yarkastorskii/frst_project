@@ -1,0 +1,10 @@
+@import url("./__progress/skill-bar-progress.css");
+
+.scale-box__skill-bar {
+    width: 100%;
+    height: 5px;
+    border-radius: 5px;
+    overflow: hidden;
+    position: relative;
+    background-color: #FFFFFF;
+}

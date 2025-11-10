@@ -1,0 +1,19 @@
+@import url("./__submit-btn/button.css");
+
+.cont__btn-area {
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    align-items: center;
+    width: 95%;
+}
+
+.cont__btn-area span {
+    font-size: 12px;
+}
+
+.cont__btn-area span a {
+    color: #1664EA;
+    text-decoration: underline;
+}

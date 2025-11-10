@@ -1,0 +1,11 @@
+@import url("./__scale-boxs/scale-box.css");
+@import url("./__scale-boxs/scale-boxs.css");
+
+.skills__developer-skill {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: var(--skill-box-gap);
+    height: 100%;
+}

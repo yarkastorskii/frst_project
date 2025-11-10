@@ -1,0 +1,22 @@
+.exp__cont-item-box {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-around;
+    height: 40%;
+    width: 100%;
+}
+
+.exp__cont-item-box * {
+    text-align: start;
+}
+
+.exp__cont-item-box h1 {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.exp__cont-item-box p {
+    font-size: 16px;
+    font-weight: 400;
+}

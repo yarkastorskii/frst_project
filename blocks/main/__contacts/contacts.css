@@ -1,0 +1,74 @@
+@import url("./__contaier/container.css");
+
+.main__contacts {
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: var(--bg-color);
+    padding: var(--all-page-paddings);
+}
+
+@media(max-width: 870px) {
+    .contacts__container {
+        flex-direction: column-reverse;
+    }
+
+    .cont__inputs-container {
+        flex-direction: column;
+    }
+
+    .container__about-info {
+        height: auto;
+        width: 90%;
+    }
+
+    .cont__btn-area {
+        flex-direction: column;
+        gap: 3vw;
+    }
+
+    .cont__btn-area span {
+        text-align: center;
+    }
+
+    .area__submit-btn {
+        width: 100%;
+        align-self: center;
+    }
+    
+    .section-about {
+        align-self: flex-start;
+    }
+}
+
+@media(min-width: 870.1px) {
+    .contacts__container {
+        flex-direction: row;
+    }
+
+    .cont__inputs-container {
+        flex-direction: row;
+    }
+
+    .cont-container-item {
+        width: 47%;
+    }
+
+    .cont__btn-area {
+        flex-direction: row;
+    }
+
+    .cont__btn-area span {
+        width: 40%;
+    }
+
+    .area__submit-btn {
+        width: 25%;
+    }
+
+    .container__about-info {
+        height: 20.75vw;
+        width: 27%;
+    }
+}

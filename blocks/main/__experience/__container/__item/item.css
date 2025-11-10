@@ -1,0 +1,16 @@
+@import url("./__item-box/item-box.css");
+
+.exp__container-item {
+    border: var(--exp-item-box-border);
+    border-radius: 10px;
+    padding: var(--base-padding);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.exp__cont-item-bigger {
+    font-size: 100px;
+    font-style: bold;
+    font-weight: 700;
+}

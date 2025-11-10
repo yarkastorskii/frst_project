@@ -1,0 +1,7 @@
+@import url("./_item/item.css");
+
+.skills__skills_list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1vw;
+}

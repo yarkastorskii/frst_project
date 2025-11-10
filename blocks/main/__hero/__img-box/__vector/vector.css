@@ -1,0 +1,5 @@
+.hero__vector {
+    display: flex;
+    position: absolute;
+    z-index: -1;
+}

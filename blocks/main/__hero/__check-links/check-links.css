@@ -1,0 +1,10 @@
+@import url("./__link-box/link-box.css");
+
+.hero__check-links {
+    margin-top: 5vh;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: var(--check-gap);
+    align-items: center;
+}

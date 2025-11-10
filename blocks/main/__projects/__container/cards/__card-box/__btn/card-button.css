@@ -1,0 +1,14 @@
+.project__card-button {
+    border: none;
+    border-radius: 5px;
+    background-color: var(--card-text-color);
+    padding: 14px;
+}
+
+.project__card-button:hover {
+    cursor: pointer;
+}
+
+.project__card-button:active {
+    transform: translateY(1px);
+}

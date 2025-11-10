@@ -1,0 +1,46 @@
+@import url("./__about/about.css");
+@import url("./__img-box/img-box.css");
+@import url("./__check-links/check-links.css");
+@import url("./__own-container/container.css");
+
+
+.main__hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    padding: var(--all-page-paddings);
+}
+
+
+
+@media(max-width: 600px) {
+    .hero__about {
+        text-align: center;
+    }
+    .hero__about h1, .hero__about p {
+        width: 95vw;
+    }
+    .hero__own-container {
+        flex-direction: column;
+    }
+    .main__hero {
+        align-items: center;
+        padding: 1rem;
+    }
+    .section-about {
+        align-self: flex-start;
+    }
+    .hero__check-links {
+        gap: 4vw;
+    }
+}
+
+@media(max-width: 420px) {
+    .hero__about h1, .hero__about p {
+        width: 85vw;
+        text-align: start;
+        position: relative;
+        left: 14%;
+    }
+}

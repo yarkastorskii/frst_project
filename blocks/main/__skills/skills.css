@@ -1,0 +1,42 @@
+@import url("./__container/container.css");
+
+.main__skils {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--bg-sec-color);
+    padding: var(--all-page-paddings);
+    gap: var(--base-gap);
+}
+
+.main__skils p {
+    text-align: center;
+}
+
+@media(max-width: 600px) {
+    .main__skils {
+        padding: 4vw;
+        text-align: start;
+        align-items: stretch;
+        justify-content: start;
+    }
+    .main__skils p,h1 {
+        width: 100%;
+        text-align: start;
+        position: relative;
+        left: 0;
+    }
+    .skils__container {
+        flex-direction: column;
+    }
+    .section-about {
+        align-self: flex-start;
+    }
+}
+
+@media(min-width: 601px) {
+    .skills__skills_list, .skills__developer-skill {
+        width: 50%;
+    }
+}

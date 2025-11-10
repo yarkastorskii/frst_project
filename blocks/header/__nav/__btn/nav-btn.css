@@ -1,0 +1,11 @@
+.nav__btn {
+    padding: var(--base-padding);
+    background-color: #1664EA;
+    border-radius: 5px;
+    color: whitesmoke;
+    cursor: pointer;
+}
+
+.nav__btn:active {
+    transform: translateY(1px);
+}

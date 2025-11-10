@@ -1,0 +1,25 @@
+@import url("./__nav/__list/ul-list.css");
+@import url("./__nav/__btn/nav-btn.css");
+@import url("./__nav/theme-tgl-btn/theme-btn.css");
+@import url("./__nav/nav.css");
+
+.header {
+    padding: var(--base-padding);
+    margin-bottom: var(--out-section-margin);
+    position: fixed;
+    height: auto;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: var(--header-bg-color);
+    backdrop-filter: blur(12px);
+    transition: transform 0.3s ease-in-out;
+    transform: translateY(0);
+    z-index: 1000;
+}
+
+.header * {
+    display: flex;
+    flex-direction: row;
+    font-size: 20px;
+    text-decoration: none;
+}

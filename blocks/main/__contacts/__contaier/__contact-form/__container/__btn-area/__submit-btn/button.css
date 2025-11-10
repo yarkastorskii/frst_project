@@ -1,0 +1,17 @@
+.area__submit-btn {
+    padding: 1vh;
+    border: none;
+    border-radius: 5px;
+    background-color: #1664EA;
+    color: #FFFFFF;
+    font-size: 20px;
+    letter-spacing: 0%;
+}
+
+.area__submit-btn:hover {
+    cursor: pointer;
+}
+
+.area__submit-btn:active {
+    transform: translateY(1px);
+}

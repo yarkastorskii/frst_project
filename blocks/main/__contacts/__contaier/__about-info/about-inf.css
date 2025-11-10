@@ -1,0 +1,8 @@
+.container__about-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: var(--bg-sec-color);
+    padding: var(--all-page-paddings);
+    border-radius: 10px;
+}

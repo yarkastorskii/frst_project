@@ -1,0 +1,5 @@
+.project__card-title {
+    color: var(--card-text-color);
+    letter-spacing: 2px;
+    font-size: 30px;
+}

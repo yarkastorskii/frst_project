@@ -1,0 +1,8 @@
+@import url("./__items/cont-item.css");
+
+.cont__inputs-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    width: 100%;
+}
